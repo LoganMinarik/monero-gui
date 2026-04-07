@@ -345,3 +345,5 @@ The Monero GUI on Windows is 64 bits only; 32-bit Windows GUI builds are not off
     \* `4` - number of CPU threads to use
 
 The executable can be found in the `.\bin` directory.
+
+## Remember to keep your recovery phrase in a safe place
